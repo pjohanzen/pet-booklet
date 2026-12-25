@@ -1,0 +1,93 @@
+.weight-scrubber {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem 0.75rem;
+  background-color: var(--surface);
+}
+
+.weight-readout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.45rem 0.9rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px dashed rgba(26, 25, 24, 0.22);
+}
+
+.weight-readout__primary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+}
+
+.weight-readout__value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink-deep);
+}
+
+.weight-readout__date {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.weight-readout__secondary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+}
+
+.weight-readout__delta {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.weight-readout__note {
+  color: var(--ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.weight-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  touch-action: pan-y;
+  cursor: crosshair;
+  user-select: none;
+}
+
+.weight-svg__tick {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  fill: var(--ink-muted);
+}
+
+.weight-chart-empty {
+  padding: 1.25rem;
+  background-color: var(--paper-bg);
+}
+
+.weight-chart-empty__title {
+  margin: 0 0 0.3rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: var(--ink-deep);
+}
+
+.weight-chart-empty__copy {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+/* The drawing shrinks with the screen, so its labels are set larger. */
+@media (max-width: 640px) {
+  .weight-svg__tick {
+    font-size: 15px;
+  }
+}

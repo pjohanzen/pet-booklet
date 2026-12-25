@@ -1,0 +1,253 @@
+.blister-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.85rem 0.95rem;
+  background-color: var(--surface);
+  border: var(--border-ink);
+  border-radius: 3px;
+  box-shadow: var(--shadow-press);
+}
+
+.blister-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem 0.75rem;
+}
+
+.blister-card__title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.blister-card__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: var(--ink-deep);
+}
+
+.blister-card__pet-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.48rem;
+  background-color: var(--paper-manila);
+  border: var(--border-ink);
+  border-radius: 2px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.blister-card__category {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  padding: 0.1rem 0.4rem;
+  background-color: var(--surface-muted);
+  border: 1px solid var(--ink-subtle);
+  border-radius: 2px;
+}
+
+.blister-card__dosage {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.55rem;
+  background-color: var(--surface-muted);
+  border: var(--border-ink);
+  border-radius: 2px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-deep);
+}
+
+.blister-card__notes {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  line-height: 1.38;
+  white-space: pre-line;
+}
+
+.blister-tray {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0.6rem;
+  background-color: var(--surface-muted);
+  border: var(--border-ink);
+  border-radius: 3px;
+}
+
+.blister-slot-wrap {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.blister-unpopped-group {
+  display: flex;
+  align-items: stretch;
+  gap: 0.35rem;
+}
+
+.blister-cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.15rem 0.5rem;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.48rem 0.7rem;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.blister-cell--unpopped {
+  background-color: var(--surface);
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-sheet);
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 110ms ease, transform 90ms ease, box-shadow 90ms ease;
+}
+
+.blister-cell--unpopped:hover:not(:disabled) {
+  background-color: #FFFFFF;
+}
+
+.blister-cell--unpopped:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: var(--shadow-press);
+}
+
+.blister-cell--unpopped.is-overdue {
+  border-color: var(--vermilion);
+  background-color: var(--vermilion-tint);
+}
+
+.blister-cell__dome-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.blister-cell__pill-svg {
+  flex-shrink: 0;
+  color: var(--ink);
+}
+
+.blister-cell__time {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-deep);
+}
+
+/* On a narrow card the line breaks between date and time, not inside them. */
+.blister-cell__time span {
+  display: inline-block;
+}
+
+.blister-cell__action-hint {
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.blister-skip-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 48px;
+  padding: 0 0.55rem;
+  background-color: var(--surface);
+  color: var(--ink-muted);
+  border: var(--border-ink);
+  border-radius: 3px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 110ms ease, color 110ms ease;
+}
+
+.blister-skip-btn:hover:not(:disabled) {
+  background-color: var(--paper-manila);
+  color: var(--ink);
+}
+
+.blister-cell--popped {
+  box-shadow: inset 1px 1px 0 rgba(26, 25, 24, 0.22);
+}
+
+.blister-cell--given {
+  background-color: var(--sage-tint);
+  border: 1.5px solid var(--sage);
+  color: var(--sage);
+}
+
+.blister-cell--late {
+  background-color: var(--amber-tint);
+  border: 1.5px solid var(--amber);
+  color: #7D5212;
+}
+
+.blister-cell--skipped {
+  background-color: var(--paper-manila);
+  border: 1px dashed var(--ink-subtle);
+  box-shadow: inset 1px 1px 0 rgba(26, 25, 24, 0.14);
+  color: var(--ink-muted);
+}
+
+.blister-cell__foil-tear {
+  position: absolute;
+  right: 4px;
+  top: 2px;
+  width: 34px;
+  height: 34px;
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.blister-cell__popped-info {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.blister-cell__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.blister-cell__subslot {
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.blister-cell__skipped-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}

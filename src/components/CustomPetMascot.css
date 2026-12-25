@@ -1,0 +1,154 @@
+.custom-pet-mascot {
+  position: relative;
+  z-index: 4;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  overflow: visible;
+}
+
+.custom-pet-mascot:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.paper-doll-stage {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  transform-origin: 50% 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.paper-doll-interactive {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  transform-origin: 50% 100%;
+  overflow: visible;
+  pointer-events: auto;
+}
+
+.paper-doll-rig {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  transform-origin: 50% 100%;
+  will-change: transform;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.paper-doll-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: bottom center;
+  -webkit-mask-position: bottom center;
+  pointer-events: none;
+}
+
+.paper-doll-eye-layer {
+  z-index: 4;
+  transition: opacity 40ms linear;
+}
+
+.paper-doll-lineart {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Accents sit beside the head. Each one needs its own width and height: the
+   stage is only 120px wide and an unsized SVG fills it. */
+.paper-doll-accent {
+  position: absolute;
+  z-index: 6;
+  display: block;
+  overflow: visible;
+  pointer-events: none;
+  transform-origin: 50% 100%;
+}
+
+.paper-doll-accent--z {
+  top: 8px;
+  left: 46px;
+  width: 11px;
+  height: 11px;
+}
+
+.paper-doll-accent--alert {
+  top: 0;
+  left: 20px;
+  width: 8px;
+  height: 20px;
+}
+
+.paper-doll-accent--ticks {
+  top: 24px;
+  left: 0;
+  width: 12px;
+  height: 10px;
+}
+
+.paper-doll-accent--sparkle-left {
+  top: 8px;
+  left: 14px;
+  width: 12px;
+  height: 12px;
+}
+
+.paper-doll-accent--sparkle-right {
+  top: 0;
+  right: 16px;
+  width: 12px;
+  height: 12px;
+}
+
+.paper-doll-accent--sparkle-ink {
+  top: 24px;
+  right: 24px;
+  width: 7px;
+  height: 7px;
+}
+
+.paper-doll-accent--heart {
+  top: 6px;
+  right: 14px;
+  width: 14px;
+  height: 13px;
+}
+
+.paper-doll-accent--purr {
+  top: 26px;
+  left: 14px;
+  width: 10px;
+  height: 14px;
+}
+
+@media (max-width: 600px) {
+  .paper-doll-stage {
+    transform: scale(0.9);
+    transform-origin: bottom center;
+  }
+}

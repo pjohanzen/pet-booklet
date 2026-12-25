@@ -1,0 +1,29 @@
+:root {
+  --paper-bg: #F6F2E9;
+  --paper-manila: #EDE5D4;
+  --paper-manila-hover: #E5DBC5;
+  --surface: #FFFDF9;
+  --surface-muted: #F3EEE3;
+  --ink: #1A1918;
+  --ink-deep: #161616;
+  --ink-muted: #5C5852;
+  --ink-subtle: #8C867D;
+  --sage: #2F6B4F;
+  --sage-tint: #E8F2EC;
+  --amber: #E09F3E;
+  --amber-tint: #FDF4E3;
+  --vermilion: #C94A38;
+  --vermilion-tint: #FCECE9;
+  /* Small text on the tint, where the main vermilion is too light to read. */
+  --vermilion-deep: #A93926;
+  --cardboard: #C8A27A;
+  --cardboard-dark: #A67E56;
+  --cardboard-interior: #221D1A;
+  --border-ink: 1px solid var(--ink);
+  --shadow-sheet: 2px 2px 0 var(--ink);
+  --shadow-sheet-lg: 4px 4px 0 var(--ink);
+  --shadow-press: 1px 1px 0 var(--ink);
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}

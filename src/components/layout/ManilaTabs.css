@@ -1,0 +1,119 @@
+.manila-tabs {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  padding-inline: 0.35rem;
+}
+
+.manila-tabs__strip {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.3rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-top: 0.2rem;
+}
+
+.manila-tabs__strip::-webkit-scrollbar {
+  display: none;
+}
+
+.manila-tab {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0.45rem 0.9rem 0.5rem;
+  margin-bottom: -1px;
+  background-color: var(--paper-manila);
+  color: var(--ink-muted);
+  border: var(--border-ink);
+  border-radius: 7px 7px 0 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease, color 120ms ease, transform 100ms ease;
+}
+
+.manila-tab:hover:not(.is-active) {
+  background-color: var(--paper-manila-hover);
+  color: var(--ink);
+}
+
+.manila-tab.is-active {
+  z-index: 3;
+  background-color: var(--surface);
+  color: var(--ink-deep);
+  border-bottom-color: var(--surface);
+  padding-top: 0.54rem;
+}
+
+.manila-tab__label {
+  max-width: 11rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.manila-tab.is-active .manila-tab__label {
+  font-weight: 600;
+}
+
+.manila-tab__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.3rem;
+  height: 1.3rem;
+  padding-inline: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background-color: var(--surface-muted);
+  color: var(--ink);
+  border: var(--border-ink);
+  border-radius: 999px;
+}
+
+.manila-tab__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: 1px solid var(--ink);
+  flex-shrink: 0;
+}
+
+.manila-tab__dot--overdue {
+  background-color: var(--vermilion);
+}
+
+.manila-tab__dot--due_soon {
+  background-color: var(--amber);
+}
+
+.manila-tab__dot--all_clear {
+  background-color: var(--sage);
+}
+
+.manila-tab--add {
+  padding-inline: 0.7rem;
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .manila-tabs {
+    padding-inline: 0.2rem;
+  }
+
+  .manila-tab {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.44rem 0.75rem 0.48rem;
+  }
+}

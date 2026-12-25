@@ -1,0 +1,206 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 1rem 1rem 3rem;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.loading-sheet {
+  padding: 2.25rem;
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+.empty-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.1rem 1.4rem 2.3rem;
+}
+
+.empty-hero__title {
+  margin: 0.75rem 0 0.45rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.45rem, 3vw, 1.95rem);
+  line-height: 1.18;
+  color: var(--ink-deep);
+}
+
+.empty-hero__copy {
+  margin: 0 0 1.25rem;
+  max-width: 31rem;
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+}
+
+.empty-hero__cta {
+  min-height: 44px;
+  padding-inline: 1.2rem;
+}
+
+.booklet-workspace {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+}
+
+.booklet-folder {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 1.15rem 1.25rem;
+  background-color: var(--surface);
+  border: var(--border-ink);
+  border-radius: 0 4px 4px 4px;
+  box-shadow: var(--shadow-sheet);
+}
+
+.section-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 0.45rem;
+  border-bottom: var(--border-ink);
+}
+
+.section-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.section-nav__tab {
+  position: relative;
+  flex: 0 0 auto;
+  min-height: 38px;
+  padding: 0.35rem 0.75rem;
+  background: transparent;
+  color: var(--ink-muted);
+  border: 1px solid transparent;
+  border-radius: 3px;
+  font-weight: 500;
+  font-size: 0.88rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 110ms ease, background-color 110ms ease;
+}
+
+.section-nav__tab:hover:not(.is-active) {
+  color: var(--ink);
+  background-color: var(--surface-muted);
+}
+
+.section-nav__tab.is-active {
+  color: var(--ink-deep);
+  font-weight: 600;
+  background-color: var(--paper-manila);
+  border-color: var(--ink);
+  box-shadow: var(--shadow-press);
+}
+
+.section-nav__tab.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0.55rem;
+  right: 0.55rem;
+  bottom: -0.48rem;
+  height: 2px;
+  background-color: var(--ink);
+}
+
+.mascot-perch-zone {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-top: 1.75rem;
+  min-height: 112px;
+  overflow: visible;
+}
+
+.booklet-main-card {
+  position: relative;
+  z-index: 1;
+  padding: 1.1rem 1.15rem;
+  background-color: var(--surface);
+  border: var(--border-ink);
+  border-radius: 3px;
+  box-shadow: var(--shadow-sheet);
+}
+
+@media (max-width: 640px) {
+  .section-nav__tab {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* All five sections fit a phone, so none hides past the edge. */
+  .section-nav {
+    gap: 0.1rem;
+  }
+
+  .section-nav__tab {
+    flex: 1 1 auto;
+    padding-inline: 0.4rem;
+    font-size: 0.85rem;
+  }
+
+  .app-shell {
+    padding: 0.75rem 0.65rem 2.5rem;
+  }
+
+  .booklet-folder {
+    padding: 0.75rem 0.75rem 1rem;
+  }
+
+  .mascot-perch-zone {
+    padding-top: 1.65rem;
+  }
+
+  .booklet-main-card {
+    padding: 0.9rem 0.8rem;
+  }
+}
+
+/* Printing a booklet page without opening the vet sheet: records, no controls. */
+@media print {
+  .section-nav,
+  .mascot-perch-zone,
+  .booklet-workspace form,
+  .booklet-workspace :is(.btn-ink, .btn-paper, .undo-pill) {
+    display: none;
+  }
+
+  .booklet-folder,
+  .booklet-main-card {
+    padding: 0;
+    border: none;
+    box-shadow: none;
+  }
+
+  .booklet-workspace :is(article, li, tr) {
+    break-inside: avoid;
+  }
+}
+
+@media print {
+  .blister-skip-btn,
+  .blister-cell__action-hint,
+  .pet-section__footer,
+  .weight-delete-btn,
+  .weight-pet-selector,
+  .passport-photo-hint,
+  .passport-copy-btn {
+    display: none;
+  }
+}

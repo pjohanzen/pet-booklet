@@ -1,0 +1,217 @@
+.mascot-customizer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--paper-bg);
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+}
+
+.mascot-customizer__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mascot-customizer__heading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+
+.mascot-customizer__mode-toggle {
+  display: inline-flex;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.mascot-customizer__mode-btn {
+  padding: 5px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.mascot-customizer__mode-btn + .mascot-customizer__mode-btn {
+  border-left: 1px solid var(--ink);
+}
+
+.mascot-customizer__mode-btn.is-active {
+  background: #1a1918;
+  color: #fffdf9;
+}
+
+.mascot-customizer__stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 10px 0;
+  background: var(--surface);
+  border: 1px solid var(--ink);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.mascot-customizer__badges {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 24px;
+}
+
+.mascot-customizer__sampled-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  font-size: 0.66rem;
+  letter-spacing: 0.05em;
+  color: #1a1918;
+  background: #f6e7cb;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+}
+
+.mascot-customizer__resample-btn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  font-size: 0.7rem;
+}
+
+.mascot-customizer__perch {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 100px;
+  padding-top: 6px;
+}
+
+.mascot-customizer__baseline {
+  width: 100%;
+  height: 10px;
+  background: #ede5d4;
+  border-top: 1px solid var(--ink);
+}
+
+.mascot-customizer__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.mascot-customizer__row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mascot-customizer__label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.mascot-customizer__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.mascot-customizer__chip {
+  padding: 4px 9px;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.mascot-customizer__chip.is-selected {
+  background: #1a1918;
+  color: #fffdf9;
+}
+
+.mascot-customizer__swatches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.mascot-customizer__swatch {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.mascot-customizer__swatch.is-selected {
+  outline: 2px solid #d58830;
+  outline-offset: 2px;
+}
+
+.mascot-customizer__picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 6px 2px 3px;
+  background: var(--surface);
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+
+.mascot-customizer__picker input[type='color'] {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .mascot-customizer__mode-btn,
+  .mascot-customizer__resample-btn,
+  .mascot-customizer__chip,
+  .mascot-customizer__picker {
+    min-height: 44px;
+  }
+
+  .mascot-customizer__chip {
+    min-width: 44px;
+  }
+
+  .mascot-customizer__swatch {
+    width: 44px;
+    height: 44px;
+  }
+
+  .mascot-customizer__picker input[type='color'] {
+    width: 44px;
+    height: 40px;
+  }
+}

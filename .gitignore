@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+*.tsbuildinfo
+*.log
+.DS_Store
+tortie-mascot-pack/
+custom/
+*.zip
+universal_multi_agent_orchestration_prompt.md

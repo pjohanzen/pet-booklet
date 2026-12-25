@@ -1,0 +1,345 @@
+.weight-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.weight-view__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed var(--ink-subtle);
+}
+
+.weight-view__title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.weight-view__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--ink-deep);
+  overflow-wrap: anywhere;
+}
+
+.weight-view__count {
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 0.14rem 0.5rem;
+  background-color: var(--surface-muted);
+  border: var(--border-ink);
+  border-radius: 2px;
+}
+
+.weight-view__drawer-btn {
+  padding: 0.42rem 0.78rem;
+  font-size: 0.83rem;
+}
+
+.weight-pet-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.weight-pet-pill {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0.34rem 0.75rem;
+  background-color: var(--paper-manila);
+  border: var(--border-ink);
+  border-radius: 2px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.weight-pet-pill.is-active {
+  background-color: var(--ink);
+  color: #fffdf9;
+  font-weight: 600;
+}
+
+.weight-inline-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem;
+  background-color: var(--paper-bg);
+}
+
+.weight-inline-form__fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.65rem;
+  align-items: end;
+}
+
+.weight-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.weight-field__label {
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+
+.weight-field__input {
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  padding: 0.4rem 0.55rem;
+  background-color: var(--surface);
+  border: var(--border-ink);
+  border-radius: 2px;
+  font-size: 0.88rem;
+}
+
+.weight-inline-form__submit {
+  display: flex;
+  align-items: flex-end;
+}
+
+.weight-inline-form__btn {
+  width: 100%;
+  min-height: 38px;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.86rem;
+}
+
+.weight-inline-form__error {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--vermilion-deep);
+  font-weight: 500;
+}
+
+.weight-ledger {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: 0.25rem;
+}
+
+.weight-ledger__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.weight-ledger__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.06rem;
+  color: var(--ink-deep);
+}
+
+.weight-ledger__sub {
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.weight-ledger-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: var(--border-ink);
+  border-radius: 3px;
+  background-color: var(--surface);
+}
+
+.weight-ledger-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.weight-ledger-table th {
+  padding: 0.52rem 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+  background-color: var(--paper-manila);
+  border-bottom: var(--border-ink);
+  white-space: nowrap;
+}
+
+.weight-ledger-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid rgba(26, 25, 24, 0.12);
+  vertical-align: middle;
+}
+
+.weight-ledger-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.weight-ledger-table__val {
+  font-weight: 600;
+  color: var(--ink-deep);
+  white-space: nowrap;
+}
+
+.weight-ledger-table__delta {
+  font-size: 0.79rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.weight-ledger-table__note {
+  color: var(--ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.weight-ledger-table__actions {
+  text-align: right;
+  width: 40px;
+}
+
+.weight-delete-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--surface);
+  border: var(--border-ink);
+  border-radius: 2px;
+  color: var(--vermilion);
+  cursor: pointer;
+}
+
+.weight-ledger__more {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.weight-ledger__more-btn {
+  padding: 0.42rem 0.78rem;
+  font-size: 0.83rem;
+}
+
+.weight-delete-btn:hover:not(:disabled) {
+  background-color: var(--vermilion-tint);
+}
+
+.weight-delete-confirm {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.weight-delete-confirm__yes,
+.weight-delete-confirm__no {
+  min-height: 28px;
+  padding: 0.15rem 0.5rem;
+  border: var(--border-ink);
+  border-radius: 2px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.weight-delete-confirm__yes {
+  background-color: var(--vermilion-tint);
+  color: var(--vermilion-deep);
+}
+
+.weight-delete-confirm__no {
+  background-color: var(--surface);
+}
+
+@media (max-width: 640px) {
+  .weight-view__drawer-btn,
+  .weight-pet-pill,
+  .weight-field__input,
+  .weight-inline-form__btn,
+  .weight-delete-confirm__yes,
+  .weight-delete-confirm__no {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .weight-delete-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Each row stacks, so nothing has to scroll sideways. */
+  .weight-ledger-table,
+  .weight-ledger-table tbody {
+    display: block;
+  }
+
+  .weight-ledger-table thead {
+    display: none;
+  }
+
+  .weight-ledger-table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      'date val actions'
+      'note delta actions';
+    align-items: center;
+    gap: 0.15rem 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid rgba(26, 25, 24, 0.12);
+  }
+
+  .weight-ledger-table tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  .weight-ledger-table td {
+    padding: 0;
+    border-bottom: none;
+  }
+
+  .weight-ledger-table__date {
+    grid-area: date;
+  }
+
+  .weight-ledger-table__val {
+    grid-area: val;
+    text-align: right;
+  }
+
+  .weight-ledger-table__delta {
+    grid-area: delta;
+    text-align: right;
+  }
+
+  .weight-ledger-table__note {
+    grid-area: note;
+  }
+
+  .weight-ledger-table td.weight-ledger-table__actions {
+    grid-area: actions;
+    width: auto;
+  }
+
+  .weight-delete-confirm {
+    flex-direction: column;
+  }
+}

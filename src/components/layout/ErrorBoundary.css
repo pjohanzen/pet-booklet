@@ -1,0 +1,51 @@
+.error-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12vh 1rem 2rem;
+}
+
+.error-page__sheet {
+  width: 100%;
+  max-width: 30rem;
+  padding: 1.5rem;
+}
+
+.error-page__title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.error-page__copy {
+  margin: 0;
+}
+
+.error-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.error-page__status {
+  margin: 1rem 0 0;
+  font-size: 0.86rem;
+  overflow-wrap: anywhere;
+}
+
+.error-page__status.is-error {
+  padding: 0.55rem 0.75rem;
+  color: var(--vermilion-deep);
+  background-color: var(--vermilion-tint);
+  border: 1px solid var(--vermilion);
+  border-radius: 3px;
+}
+
+@media (max-width: 640px) {
+  .error-page__btn {
+    min-height: 44px;
+  }
+}

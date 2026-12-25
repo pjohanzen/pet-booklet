@@ -1,0 +1,473 @@
+html {
+  /* Keeps Tab-focused fields visible above sticky Save footers on mobile. */
+  scroll-padding-bottom: 6rem;
+}
+
+.passport-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.passport-view__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed var(--ink-subtle);
+}
+
+.passport-view__title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.passport-view__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--ink-deep);
+}
+
+.passport-view__count {
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 0.14rem 0.5rem;
+  background-color: var(--surface-muted);
+  border: var(--border-ink);
+  border-radius: 2px;
+}
+
+.passport-view__add-btn {
+  padding: 0.44rem 0.82rem;
+  font-size: 0.85rem;
+}
+
+.passport-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.passport-card {
+  display: flex;
+  flex-direction: column;
+  /* Not `hidden`, which would stop the save footer from sticking. */
+  overflow: clip;
+}
+
+.passport-card__top-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.58rem 0.95rem;
+  background-color: var(--paper-manila);
+  border-bottom: var(--border-ink);
+}
+
+.passport-card__top-left {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.passport-card__caption {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-deep);
+}
+
+.passport-card__species-stamp {
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 0.08rem 0.42rem;
+  background-color: var(--surface);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+}
+
+.passport-card__edit-toggle {
+  padding: 0.3rem 0.62rem;
+  font-size: 0.78rem;
+  box-shadow: var(--shadow-press);
+}
+
+.passport-file-input {
+  display: none;
+}
+
+.passport-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1rem;
+}
+
+.passport-card__identity {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.passport-photo-frame {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--paper-bg);
+  border: var(--border-ink);
+  border-radius: 2px;
+  box-shadow: var(--shadow-press);
+  overflow: hidden;
+  padding: 0;
+}
+
+.passport-photo-btn {
+  cursor: pointer;
+}
+
+.passport-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.passport-emblem {
+  color: var(--ink);
+}
+
+.passport-photo-hint {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.12rem 0.36rem;
+  background-color: var(--surface);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+.passport-card__fields {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.passport-card__name {
+  overflow-wrap: anywhere;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.42rem;
+  line-height: 1.18;
+  color: var(--ink-deep);
+}
+
+.passport-card__breed {
+  overflow-wrap: anywhere;
+  margin: 0.15rem 0 0.65rem;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.passport-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.55rem 0.9rem;
+  margin: 0;
+}
+
+.passport-meta__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.passport-meta__item dt {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+
+.passport-meta__item dd {
+  overflow-wrap: anywhere;
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-deep);
+}
+
+.passport-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.passport-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.12rem 0.42rem;
+  background-color: var(--surface-muted);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.passport-copy-btn:hover {
+  background-color: var(--paper-manila);
+}
+
+.passport-allergy-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 0.85rem;
+  padding: 0.6rem 0.8rem;
+  background-color: var(--paper-bg);
+  border: var(--border-ink);
+  border-radius: 2px;
+}
+
+.passport-allergy-banner.has-allergies {
+  background-color: var(--vermilion-tint);
+  border-color: var(--vermilion);
+}
+
+.passport-allergy-banner__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--ink-deep);
+}
+
+.passport-allergy-banner.has-allergies .passport-allergy-banner__label {
+  color: var(--vermilion-deep);
+}
+
+.passport-allergy-banner__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.passport-allergy-tag {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.12rem 0.48rem;
+  background-color: var(--surface);
+  border: 1px solid var(--vermilion);
+  border-radius: 2px;
+  color: var(--vermilion-deep);
+}
+
+.passport-allergy-banner__none {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.passport-vet-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+}
+
+.passport-vet-box,
+.passport-notes-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.65rem 0.8rem;
+  background-color: var(--paper-bg);
+  border: 1px solid rgba(26, 25, 24, 0.25);
+  border-radius: 2px;
+}
+
+.passport-vet-box__label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+
+.passport-vet-box__name {
+  overflow-wrap: anywhere;
+  font-weight: 500;
+  color: var(--ink-deep);
+}
+
+.passport-vet-box__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--sage);
+  text-decoration: underline;
+}
+
+.passport-notes-box__text {
+  overflow-wrap: anywhere;
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink);
+  white-space: pre-line;
+}
+
+.passport-card__footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0.45rem;
+  border-top: 1px dashed rgba(26, 25, 24, 0.22);
+}
+
+.passport-delete-btn {
+  padding: 0.34rem 0.68rem;
+  font-size: 0.79rem;
+  color: var(--vermilion);
+  box-shadow: var(--shadow-press);
+}
+
+.passport-delete-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.passport-delete-confirm__prompt {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--vermilion);
+}
+
+.passport-delete-confirm__yes,
+.passport-delete-confirm__no {
+  padding: 0.32rem 0.62rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: var(--border-ink);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.passport-delete-confirm__yes {
+  background-color: var(--vermilion);
+  color: #fffdf9;
+}
+
+.passport-delete-confirm__no {
+  background-color: var(--surface);
+  color: var(--ink);
+}
+
+.passport-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1rem;
+  scroll-padding-bottom: 6rem;
+}
+
+.passport-edit-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin: 0 -1rem -1rem;
+  padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+  background-color: var(--surface);
+  border-top: 1px dashed var(--ink-subtle);
+}
+
+.passport-save-btn {
+  padding: 0.45rem 0.95rem;
+  font-size: 0.86rem;
+}
+
+.passport-unsaved-guard {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem 0.85rem;
+  margin-top: 0.7rem;
+  padding: 0.6rem 0.75rem;
+  background-color: var(--amber-tint);
+}
+
+.passport-unsaved-guard__text {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-deep);
+}
+
+.passport-unsaved-guard__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.passport-unsaved-guard__actions .btn-ink,
+.passport-unsaved-guard__actions .btn-paper {
+  padding: 0.36rem 0.72rem;
+  font-size: 0.8rem;
+}
+
+@media print {
+  .passport-unsaved-guard {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .passport-view__add-btn,
+  .passport-card__edit-toggle,
+  .passport-copy-btn,
+  .passport-vet-box__phone,
+  .passport-delete-btn,
+  .passport-delete-confirm__yes,
+  .passport-delete-confirm__no,
+  .passport-save-btn,
+  .passport-unsaved-guard__actions .btn-ink,
+  .passport-unsaved-guard__actions .btn-paper {
+    min-height: 44px;
+  }
+
+  .passport-copy-btn,
+  .passport-delete-confirm__yes,
+  .passport-delete-confirm__no {
+    min-width: 44px;
+  }
+}

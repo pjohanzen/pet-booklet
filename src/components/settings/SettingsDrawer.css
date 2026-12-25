@@ -1,0 +1,330 @@
+.settings-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+  background: rgba(22, 22, 22, 0.34);
+  display: flex;
+  justify-content: flex-end;
+  padding: 16px;
+}
+
+.settings-drawer {
+  width: min(440px, 100%);
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+}
+
+.settings-drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--paper-manila);
+  border-bottom: 1px solid var(--ink);
+}
+
+.settings-drawer__title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.settings-drawer__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.settings-drawer__subtitle {
+  margin: 2px 0 0;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.settings-drawer__close {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-drawer__body {
+  padding: 18px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.settings-section__label {
+  margin: 0;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.settings-pref-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  background: var(--paper-bg);
+}
+
+.settings-pref-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+}
+
+.settings-pref-row + .settings-pref-row {
+  border-top: 1px solid var(--ink);
+}
+
+.settings-pref-row__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.settings-pref-row__name {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.settings-pref-row__hint {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+.settings-pref-row__toggle {
+  min-width: 58px;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.settings-pref-row__toggle.is-active {
+  background: var(--amber-tint);
+  border-color: var(--ink);
+}
+
+.settings-danger-zone {
+  margin-top: auto;
+  padding: 14px;
+  border: 1px solid var(--vermilion);
+  border-radius: 6px;
+  background: var(--vermilion-tint);
+}
+
+.settings-danger-zone__header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--vermilion-deep);
+}
+
+.settings-danger-zone__title {
+  margin: 0;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.settings-danger-zone__desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.settings-danger-zone__empty {
+  margin: 0;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.settings-danger-btn {
+  padding: 8px 14px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--vermilion-deep);
+  background: var(--surface);
+  border: 1px solid var(--vermilion);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0 var(--vermilion);
+  cursor: pointer;
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+}
+
+.settings-danger-btn:hover:not(:disabled) {
+  background: var(--vermilion-tint);
+}
+
+.settings-danger-btn:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--vermilion);
+}
+
+.settings-danger-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.settings-danger-btn--solid {
+  color: var(--surface);
+  background: var(--vermilion);
+  border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.settings-danger-btn--solid:hover:not(:disabled) {
+  background: var(--vermilion-deep);
+}
+
+.settings-danger-btn--solid:active:not(:disabled) {
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.settings-confirm-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--vermilion);
+  border-radius: 5px;
+}
+
+.settings-confirm-box__warning {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.settings-confirm-box__label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.settings-confirm-box__input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: var(--paper-bg);
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+}
+
+.settings-data__desc,
+.settings-data__status,
+.settings-restore-box__text {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.settings-restore-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--paper-bg);
+  border: 1px solid var(--ink);
+  border-radius: 5px;
+}
+
+.settings-restore-box__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.settings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.settings-actions--end {
+  justify-content: flex-end;
+}
+
+.settings-btn {
+  padding: 8px 14px;
+  font-size: 0.85rem;
+}
+
+.settings-error {
+  margin: 0;
+  padding: 6px 8px;
+  font-size: 0.8rem;
+  color: var(--vermilion-deep);
+  background: var(--vermilion-tint);
+  border: 1px solid var(--vermilion);
+  border-radius: 4px;
+}
+
+@media (max-width: 640px) {
+  .settings-drawer-backdrop {
+    padding: 8px;
+  }
+
+  .settings-pref-row {
+    align-items: flex-start;
+  }
+
+  .settings-drawer__close {
+    width: 44px;
+    height: 44px;
+  }
+
+  .settings-pref-row__toggle,
+  .settings-btn,
+  .settings-danger-btn,
+  .settings-confirm-box__input {
+    min-height: 44px;
+  }
+
+  /* 16px keeps iOS from zooming in on focus. */
+  .settings-confirm-box__input {
+    font-size: 1rem;
+  }
+}

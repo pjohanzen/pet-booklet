@@ -1,0 +1,117 @@
+/* Always present, so a new stamp is read out. Takes no room while empty. */
+.stamped-region:empty {
+  position: absolute;
+}
+
+.stamped-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0.65rem 0.85rem;
+  background-color: var(--sage-tint);
+  border: 1.5px solid var(--sage);
+  border-radius: 3px;
+}
+
+.stamped-strip__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.stamped-strip__seal {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.48rem;
+  border: 1.5px solid var(--sage);
+  border-radius: 2px;
+  background-color: var(--surface);
+  color: var(--sage);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.stamped-strip__label {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-deep);
+}
+
+.vaccine-due {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.8rem 0.9rem;
+  background-color: var(--surface);
+  border: var(--border-ink);
+  border-radius: 3px;
+  box-shadow: var(--shadow-press);
+}
+
+.vaccine-due__main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.vaccine-due__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.vaccine-due__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: var(--ink-deep);
+}
+
+.vaccine-due__tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.45rem;
+  border-radius: 2px;
+  border: 1px solid currentColor;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.vaccine-due__tag.is-overdue {
+  background-color: var(--vermilion-tint);
+  color: var(--vermilion-deep);
+}
+
+.vaccine-due__tag.is-due-soon {
+  background-color: var(--amber-tint);
+  color: #7D5212;
+  border-color: var(--amber);
+}
+
+.vaccine-due__meta {
+  margin: 0;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.vaccine-due__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.vaccine-due__stamp-btn,
+.vaccine-due__ics-btn {
+  min-height: 44px;
+  padding: 0.38rem 0.7rem;
+  font-size: 0.8rem;
+}

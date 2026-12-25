@@ -1,0 +1,324 @@
+.clipboard-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 0.75rem;
+  background-color: rgba(26, 25, 24, 0.44);
+}
+
+.clipboard-drawer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 40rem;
+  max-height: 90dvh;
+  margin-top: 1.5rem;
+  background-color: var(--surface);
+  border: 1.5px solid var(--ink);
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 -4px 0 var(--ink);
+}
+
+.clipboard-clasp {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.clipboard-clasp__plate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  width: 136px;
+  height: 24px;
+  padding: 0 0.6rem;
+  background-color: var(--cardboard);
+  border: 1.5px solid var(--ink);
+  border-radius: 4px 4px 2px 2px;
+  box-shadow: var(--shadow-press);
+}
+
+.clipboard-clasp__rivet {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--ink);
+}
+
+.clipboard-clasp__bar {
+  flex: 1;
+  height: 4px;
+  background-color: var(--ink);
+  border-radius: 2px;
+}
+
+.clipboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1.25rem 1.1rem 0.75rem;
+  background-color: var(--paper-manila);
+  border-bottom: var(--border-ink);
+  border-radius: 7px 7px 0 0;
+}
+
+.clipboard-header__left {
+  min-width: 0;
+  flex: 1;
+}
+
+.clipboard-header__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--ink-deep);
+}
+
+.clipboard-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.clipboard-tab {
+  min-height: 44px;
+  padding: 0.35rem 0.85rem;
+  background-color: var(--surface-muted);
+  color: var(--ink-muted);
+  border: var(--border-ink);
+  border-radius: 3px;
+  font-weight: 500;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background-color 110ms ease, color 110ms ease;
+}
+
+.clipboard-tab.is-active {
+  background-color: var(--ink);
+  color: var(--surface);
+}
+
+.clipboard-tab:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.clipboard-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background-color: var(--surface);
+  color: var(--ink);
+  border: var(--border-ink);
+  border-radius: 3px;
+  box-shadow: var(--shadow-press);
+  cursor: pointer;
+}
+
+.clipboard-close:hover {
+  background-color: var(--surface-muted);
+}
+
+.clipboard-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1.05rem 1.1rem 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  /* Keeps Tab-focused fields clear of the sticky Save footer. */
+  scroll-padding-bottom: 6rem;
+}
+
+.drawer-error {
+  flex: 1 0 100%;
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  background-color: var(--vermilion-tint);
+  color: var(--vermilion-deep);
+  border: 1.5px solid var(--vermilion);
+  border-radius: 3px;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.drawer-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.drawer-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.drawer-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.drawer-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+
+.drawer-input,
+.drawer-textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.72rem;
+  background-color: #FFFFFF;
+  color: var(--ink-deep);
+  border: var(--border-ink);
+  border-radius: 3px;
+  font-size: 0.94rem;
+}
+
+.drawer-textarea {
+  min-height: 68px;
+  resize: vertical;
+}
+
+.drawer-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.drawer-chip {
+  min-height: 44px;
+  padding: 0.35rem 0.75rem;
+  background-color: var(--surface-muted);
+  color: var(--ink);
+  border: var(--border-ink);
+  border-radius: 3px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 110ms ease, color 110ms ease;
+}
+
+.drawer-chip.is-selected {
+  background-color: var(--ink);
+  color: var(--surface);
+}
+
+.drawer-photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.drawer-upload-btn {
+  min-height: 44px;
+}
+
+.drawer-photo-preview {
+  position: relative;
+  display: inline-flex;
+  border: var(--border-ink);
+  border-radius: 3px;
+  overflow: hidden;
+  width: 60px;
+  height: 60px;
+}
+
+.drawer-photo-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.drawer-times-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.drawer-time-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0 0.45rem;
+  background-color: #FFFFFF;
+  border: var(--border-ink);
+  border-radius: 3px;
+}
+
+.drawer-time-input {
+  border: none;
+  background: transparent;
+  font-size: 0.88rem;
+  min-height: 44px;
+  padding: 0.15rem;
+}
+
+.drawer-time-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--ink-muted);
+}
+
+.drawer-add-time-btn {
+  min-height: 44px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.84rem;
+}
+
+/* Stays in view, so the save button and any error are never off screen. */
+.clipboard-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin: 0 -1.1rem;
+  padding: 0.75rem 1.1rem calc(0.9rem + env(safe-area-inset-bottom));
+  background-color: var(--surface);
+  border-top: 1px dashed var(--ink-subtle);
+}
+
+.clipboard-footer__btn {
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+}
+
+@media (max-width: 560px) {
+  .clipboard-backdrop {
+    padding: 0;
+  }
+
+  .drawer-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
