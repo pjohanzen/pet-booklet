@@ -45,7 +45,7 @@ Product rules (verbatim):
 - D-1 — CLOSED (verified Cycle 3, re-verified Cycles 4 and 5): `shasum -a 256 -c node_modules/.cache/ship/mascot.sha256` from `public/mascot` = 161/161 OK including `./custom/manifest.json`; `dist/mascot/custom/manifest.json` matches `public/mascot/custom/manifest.json` (sha256 `89b13d11…1c3a3`).
 - D-2 — CLOSED (verified Cycle 4, re-verified Cycle 5): full E2E desktop + mobile passed in one run (Cycle 5: 102 passed, 2 skipped, 0 failed of 104, exit 0); `regressions.spec.ts:157` and `:293` pass on both projects.
 - D-3 — CLOSED (verified): `npm run build` exit 0 at 20:14:33 PST replaced `dist/` with a fresh build (2020 modules, 185 precache entries); the Cycle 5 E2E run served that build on 4199.
-- D-4: A lead scratch copy at `/private/tmp/claude-501/.../scratchpad/work` is outdated and superseded by the project folder; never copy from it.
+- D-4: A lead scratch copy at `<local-scratch-copy>` is outdated and superseded by the project folder; never copy from it.
 - Q3-1 — CLOSED (verified Cycle 4, re-verified Cycle 5): stale Undo after restore/wipe is filtered out (`VaccineDue.tsx:89–131`) and refused inside the `rw` transaction (`hooks.ts:270–272`); `polish.spec.ts:30` passes both projects.
 - Q3-2 — CLOSED for deleted records (verified Cycle 4; post-stamp residual Q4-1 now closed in Cycle 5): missing record → predicate false → pill hidden, Undo returns without error/notice.
 - Q3-3 — CLOSED for All Pets (verified Cycle 4; single-pet residual Q4-4 now closed in Cycle 5): `PetSection.tsx:50–53,112–116` filters by `pet_id`; `polish.spec.ts:65` passes both projects.

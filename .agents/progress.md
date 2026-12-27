@@ -503,7 +503,7 @@ Independent QA gate on the tree as handed over by Workers A/B. No files in
      159 |   await page.reload();
      160 |   await expect(page.getByText('Amox').first()).toBeVisible();
      161 |   expect((await dumpDb(page)).medications).toHaveLength(1);
-       at /Users/pjohanzen/Documents/stuff/pet app/tests/e2e/regressions.spec.ts:158:24
+       at <repo-root>/tests/e2e/regressions.spec.ts:158:24
    ```
    Failure snapshot shows a fresh Quick-Add Clipboard with **empty `Name *`**
    field, no error. Triage: likely race — after save and focus return to the
@@ -530,7 +530,7 @@ Independent QA gate on the tree as handed over by Workers A/B. No files in
      316 |
      317 |   await button(page, 'Vet Sheet').click();
      318 |   const sheet = dialog(page, 'Vet and sitter summary');
-       at /Users/pjohanzen/Documents/stuff/pet app/tests/e2e/regressions.spec.ts:315:39
+       at <repo-root>/tests/e2e/regressions.spec.ts:315:39
    ```
    `whiteSpace` is `locator.evaluate((el) => getComputedStyle(el).whiteSpace)`.
    Receiving `""` means the evaluated node was detached. The rule exists:
@@ -982,7 +982,7 @@ EXIT_CODE=0
 ### 2. `npm test` — exit 0 (9 files, 134 tests, 0 failed)
 
 ```
- RUN  v5.1.2 /Users/pjohanzen/Documents/stuff/pet app
+ RUN  v5.1.2 <repo-root>
 
  Test Files  9 passed (9)
       Tests  134 passed (134)
