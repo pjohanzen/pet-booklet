@@ -1,5 +1,21 @@
+# Secrets & credentials
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+*.p12
+service-account*.json
+
+# Dependencies, build & test outputs
 node_modules/
+.next/
+.turbo/
 dist/
+build/
+out/
+.dart_tool/
 coverage/
 test-results/
 playwright-report/
@@ -8,7 +24,9 @@ playwright/.cache/
 *.tsbuildinfo
 *.log
 .DS_Store
-tortie-mascot-pack/
-custom/
+
+# Local-only raw asset packs & prompt
+/tortie-mascot-pack/
+/custom/
 *.zip
-universal_multi_agent_orchestration_prompt.md
+/universal_multi_agent_orchestration_prompt.md

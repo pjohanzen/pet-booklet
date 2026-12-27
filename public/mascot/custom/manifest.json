@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "archetypes": {
+    "cat": {
+      "label": "Cat",
+      "species": "cat",
+      "installed": true,
+      "patterns": [
+        "solid",
+        "tabby",
+        "tuxedo",
+        "tortie",
+        "calico",
+        "siamese"
+      ],
+      "poses": {
+        "sleeping": {
+          "width": 240,
+          "height": 144,
+          "displayHeightPx": 72,
+          "perchOffsetY": 6,
+          "baseMask": "sleeping/base-mask.png",
+          "lineart": "sleeping/lineart.png",
+          "blazeMask": "sleeping/blaze-mask.png",
+          "patternMasks": {
+            "tabby": [
+              "sleeping/pattern-tabby.png"
+            ],
+            "tuxedo": [
+              "sleeping/pattern-tuxedo.png"
+            ],
+            "tortie": [
+              "sleeping/pattern-tortie.png"
+            ],
+            "calico": [
+              "sleeping/pattern-calico-a.png",
+              "sleeping/pattern-calico-b.png"
+            ],
+            "siamese": [
+              "sleeping/pattern-siamese.png"
+            ]
+          }
+        },
+        "sitting": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 6,
+          "baseMask": "sitting/base-mask.png",
+          "lineart": "sitting/lineart.png",
+          "blazeMask": "sitting/blaze-mask.png",
+          "eyesOpenMask": "sitting/eyes-open-mask.png",
+          "eyesBlinkMask": "sitting/eyes-blink-mask.png",
+          "patternMasks": {
+            "tabby": [
+              "sitting/pattern-tabby.png"
+            ],
+            "tuxedo": [
+              "sitting/pattern-tuxedo.png"
+            ],
+            "tortie": [
+              "sitting/pattern-tortie.png"
+            ],
+            "calico": [
+              "sitting/pattern-calico-a.png",
+              "sitting/pattern-calico-b.png"
+            ],
+            "siamese": [
+              "sitting/pattern-siamese.png"
+            ]
+          }
+        },
+        "alert": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 8,
+          "baseMask": "alert/base-mask.png",
+          "lineart": "alert/lineart.png",
+          "blazeMask": "alert/blaze-mask.png",
+          "eyesOpenMask": "alert/eyes-open-mask.png",
+          "eyesBlinkMask": "alert/eyes-blink-mask.png",
+          "patternMasks": {
+            "tabby": [
+              "alert/pattern-tabby.png"
+            ],
+            "tuxedo": [
+              "alert/pattern-tuxedo.png"
+            ],
+            "tortie": [
+              "alert/pattern-tortie.png"
+            ],
+            "calico": [
+              "alert/pattern-calico-a.png",
+              "alert/pattern-calico-b.png"
+            ],
+            "siamese": [
+              "alert/pattern-siamese.png"
+            ]
+          }
+        },
+        "happy": {
+          "width": 240,
+          "height": 188,
+          "displayHeightPx": 94,
+          "perchOffsetY": 6,
+          "baseMask": "happy/base-mask.png",
+          "lineart": "happy/lineart.png",
+          "blazeMask": "happy/blaze-mask.png",
+          "patternMasks": {
+            "tabby": [
+              "happy/pattern-tabby.png"
+            ],
+            "tuxedo": [
+              "happy/pattern-tuxedo.png"
+            ],
+            "tortie": [
+              "happy/pattern-tortie.png"
+            ],
+            "calico": [
+              "happy/pattern-calico-a.png",
+              "happy/pattern-calico-b.png"
+            ],
+            "siamese": [
+              "happy/pattern-siamese.png"
+            ]
+          }
+        }
+      }
+    },
+    "dog-pointy": {
+      "label": "Pointy-Ear Dog",
+      "species": "dog",
+      "installed": true,
+      "patterns": [
+        "solid",
+        "bicolor",
+        "spotted",
+        "tan-points",
+        "patched"
+      ],
+      "poses": {
+        "sleeping": {
+          "width": 240,
+          "height": 144,
+          "displayHeightPx": 72,
+          "perchOffsetY": 6,
+          "baseMask": "sleeping/base-mask.png",
+          "lineart": "sleeping/lineart.png",
+          "blazeMask": "sleeping/blaze-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "sleeping/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "sleeping/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "sleeping/pattern-tan-points.png"
+            ],
+            "patched": [
+              "sleeping/pattern-patched-a.png",
+              "sleeping/pattern-patched-b.png"
+            ]
+          }
+        },
+        "sitting": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 6,
+          "baseMask": "sitting/base-mask.png",
+          "lineart": "sitting/lineart.png",
+          "blazeMask": "sitting/blaze-mask.png",
+          "eyesOpenMask": "sitting/eyes-open-mask.png",
+          "eyesBlinkMask": "sitting/eyes-blink-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "sitting/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "sitting/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "sitting/pattern-tan-points.png"
+            ],
+            "patched": [
+              "sitting/pattern-patched-a.png",
+              "sitting/pattern-patched-b.png"
+            ]
+          }
+        },
+        "alert": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 8,
+          "baseMask": "alert/base-mask.png",
+          "lineart": "alert/lineart.png",
+          "blazeMask": "alert/blaze-mask.png",
+          "eyesOpenMask": "alert/eyes-open-mask.png",
+          "eyesBlinkMask": "alert/eyes-blink-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "alert/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "alert/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "alert/pattern-tan-points.png"
+            ],
+            "patched": [
+              "alert/pattern-patched-a.png",
+              "alert/pattern-patched-b.png"
+            ]
+          }
+        },
+        "happy": {
+          "width": 240,
+          "height": 188,
+          "displayHeightPx": 94,
+          "perchOffsetY": 6,
+          "baseMask": "happy/base-mask.png",
+          "lineart": "happy/lineart.png",
+          "blazeMask": "happy/blaze-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "happy/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "happy/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "happy/pattern-tan-points.png"
+            ],
+            "patched": [
+              "happy/pattern-patched-a.png",
+              "happy/pattern-patched-b.png"
+            ]
+          }
+        }
+      }
+    },
+    "dog-floppy": {
+      "label": "Floppy-Ear Dog",
+      "species": "dog",
+      "installed": true,
+      "patterns": [
+        "solid",
+        "bicolor",
+        "spotted",
+        "tan-points",
+        "patched"
+      ],
+      "poses": {
+        "sleeping": {
+          "width": 240,
+          "height": 144,
+          "displayHeightPx": 72,
+          "perchOffsetY": 6,
+          "baseMask": "sleeping/base-mask.png",
+          "lineart": "sleeping/lineart.png",
+          "blazeMask": "sleeping/blaze-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "sleeping/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "sleeping/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "sleeping/pattern-tan-points.png"
+            ],
+            "patched": [
+              "sleeping/pattern-patched-a.png",
+              "sleeping/pattern-patched-b.png"
+            ]
+          }
+        },
+        "sitting": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 6,
+          "baseMask": "sitting/base-mask.png",
+          "lineart": "sitting/lineart.png",
+          "blazeMask": "sitting/blaze-mask.png",
+          "eyesOpenMask": "sitting/eyes-open-mask.png",
+          "eyesBlinkMask": "sitting/eyes-blink-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "sitting/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "sitting/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "sitting/pattern-tan-points.png"
+            ],
+            "patched": [
+              "sitting/pattern-patched-a.png",
+              "sitting/pattern-patched-b.png"
+            ]
+          }
+        },
+        "alert": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 8,
+          "baseMask": "alert/base-mask.png",
+          "lineart": "alert/lineart.png",
+          "blazeMask": "alert/blaze-mask.png",
+          "eyesOpenMask": "alert/eyes-open-mask.png",
+          "eyesBlinkMask": "alert/eyes-blink-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "alert/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "alert/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "alert/pattern-tan-points.png"
+            ],
+            "patched": [
+              "alert/pattern-patched-a.png",
+              "alert/pattern-patched-b.png"
+            ]
+          }
+        },
+        "happy": {
+          "width": 240,
+          "height": 188,
+          "displayHeightPx": 94,
+          "perchOffsetY": 6,
+          "baseMask": "happy/base-mask.png",
+          "lineart": "happy/lineart.png",
+          "blazeMask": "happy/blaze-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "happy/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "happy/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "happy/pattern-tan-points.png"
+            ],
+            "patched": [
+              "happy/pattern-patched-a.png",
+              "happy/pattern-patched-b.png"
+            ]
+          }
+        }
+      }
+    },
+    "dog-fluffy": {
+      "label": "Fluffy Dog",
+      "species": "dog",
+      "installed": true,
+      "patterns": [
+        "solid",
+        "bicolor",
+        "spotted",
+        "tan-points",
+        "patched"
+      ],
+      "poses": {
+        "sleeping": {
+          "width": 240,
+          "height": 144,
+          "displayHeightPx": 72,
+          "perchOffsetY": 6,
+          "baseMask": "sleeping/base-mask.png",
+          "lineart": "sleeping/lineart.png",
+          "blazeMask": "sleeping/blaze-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "sleeping/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "sleeping/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "sleeping/pattern-tan-points.png"
+            ],
+            "patched": [
+              "sleeping/pattern-patched-a.png",
+              "sleeping/pattern-patched-b.png"
+            ]
+          }
+        },
+        "sitting": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 6,
+          "baseMask": "sitting/base-mask.png",
+          "lineart": "sitting/lineart.png",
+          "blazeMask": "sitting/blaze-mask.png",
+          "eyesOpenMask": "sitting/eyes-open-mask.png",
+          "eyesBlinkMask": "sitting/eyes-blink-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "sitting/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "sitting/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "sitting/pattern-tan-points.png"
+            ],
+            "patched": [
+              "sitting/pattern-patched-a.png",
+              "sitting/pattern-patched-b.png"
+            ]
+          }
+        },
+        "alert": {
+          "width": 240,
+          "height": 184,
+          "displayHeightPx": 92,
+          "perchOffsetY": 8,
+          "baseMask": "alert/base-mask.png",
+          "lineart": "alert/lineart.png",
+          "blazeMask": "alert/blaze-mask.png",
+          "eyesOpenMask": "alert/eyes-open-mask.png",
+          "eyesBlinkMask": "alert/eyes-blink-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "alert/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "alert/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "alert/pattern-tan-points.png"
+            ],
+            "patched": [
+              "alert/pattern-patched-a.png",
+              "alert/pattern-patched-b.png"
+            ]
+          }
+        },
+        "happy": {
+          "width": 240,
+          "height": 188,
+          "displayHeightPx": 94,
+          "perchOffsetY": 6,
+          "baseMask": "happy/base-mask.png",
+          "lineart": "happy/lineart.png",
+          "blazeMask": "happy/blaze-mask.png",
+          "patternMasks": {
+            "bicolor": [
+              "happy/pattern-bicolor.png"
+            ],
+            "spotted": [
+              "happy/pattern-spotted.png"
+            ],
+            "tan-points": [
+              "happy/pattern-tan-points.png"
+            ],
+            "patched": [
+              "happy/pattern-patched-a.png",
+              "happy/pattern-patched-b.png"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
